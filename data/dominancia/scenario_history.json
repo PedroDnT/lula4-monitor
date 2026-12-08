@@ -270,5 +270,13 @@
     "ancora": 0.46877325969285794,
     "deriva": 0.4734601351167287,
     "estresse": 0.057766605190413337
+  },
+  {
+    "date": "2026-12-08",
+    "label": "Agora 2026-12-08",
+    "note": "Cálculo: partida × verossimilhança normal; DI1F29 SILO de 2026-12-07; ver ledger.",
+    "ancora": 0.4713195227532449,
+    "deriva": 0.4719791338581179,
+    "estresse": 0.05670134338863719
   }
 ]
