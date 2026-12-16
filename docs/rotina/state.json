@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "start": [
     0.49258018190521785,
     0.325058697485696,
@@ -34,8 +34,8 @@
     "stf-oposicao"
   ],
   "facts_sha256": "098b74c81c4ad2f9eed539b06e756f79f83490edb286a2917614a79f5ff5417d",
-  "weights_sha256": "5f3474e033d9e7d73c299fbe446edddb470d9fbfbf7f94114e45144792d22ded",
-  "history_sha256": "9c766c9803efc884e4fbdf844dfe6c11bfdd4a342314c5913026687fbfb25100",
+  "weights_sha256": "b363e88ae39320ea34222ef82b43fc925219159e1b24e9b516c927312a96357d",
+  "history_sha256": "eeddf1af46e28273fa20bcd3dc7910ef70bc58cbc6c5f6c7838bfae8dd32a47b",
   "baseline_origin": "Julgamento",
   "baseline_source": "6b023ca; decisão de Pedro em 04/11/2026",
   "unresolved": [
@@ -2511,6 +2511,93 @@
             0.5264209039722255,
             0.43635215436020475,
             0.037226941667569645
+          ]
+        },
+        "changes": [],
+        "sources": [],
+        "method": {
+          "marks_bp": {
+            "origin": "Cálculo",
+            "value": [
+              28,
+              123,
+              295
+            ],
+            "source": "data/research/term_premium.json (research/termpremium.py): caminho da Selic por cenário (Julgamento) + prêmio medido (Cálculo)"
+          },
+          "sigma_bp": {
+            "origin": "Julgamento",
+            "value": 100,
+            "source": "data/research/sigma.json (research/sigma.py): faixa medida de 78 a 123 bp, mediana 101"
+          },
+          "formula": "normalize(start * exp(-(move_bp - marks_bp)^2 / (2 * sigma_bp^2)))"
+        },
+        "warnings": [
+          "Partida 30/10: 48/32/20 sem fato justificativo; não recalcular retroativamente."
+        ]
+      }
+    },
+    "2026-12-16": {
+      "market": {
+        "origin": "Dado",
+        "url": "https://zcjbtpxuhdekpwcxmepn.supabase.co/rest/v1/rpc/future_series",
+        "args": {
+          "p_ticker": "DI1F29",
+          "p_from": "2026-10-23"
+        },
+        "date": "2026-12-15",
+        "rate_pct": 13.601,
+        "baseline_date": "2026-10-23",
+        "baseline_pct": 12.64,
+        "baseline_source": "prev_settlement_rate de 2026-10-26 (B3 Price Report via SILO)",
+        "response_sha256": "745db6cfb7b8e5241ebac34ee0872b4f7c43a3650e3327f586a27c9fde724736"
+      },
+      "changes": [],
+      "start": [
+        0.49258018190521785,
+        0.325058697485696,
+        0.18236112060908613
+      ],
+      "now": [
+        0.5355790872882442,
+        0.42983314051900784,
+        0.03458777219274794
+      ],
+      "report": {
+        "run_date_brt": "2026-12-16",
+        "prepared_at_brt": "2026-12-16T11:24:32.632028-03:00",
+        "market": {
+          "origin": "Dado",
+          "url": "https://zcjbtpxuhdekpwcxmepn.supabase.co/rest/v1/rpc/future_series",
+          "args": {
+            "p_ticker": "DI1F29",
+            "p_from": "2026-10-23"
+          },
+          "date": "2026-12-15",
+          "rate_pct": 13.601,
+          "baseline_date": "2026-10-23",
+          "baseline_pct": 12.64,
+          "baseline_source": "prev_settlement_rate de 2026-10-26 (B3 Price Report via SILO)",
+          "response_sha256": "745db6cfb7b8e5241ebac34ee0872b4f7c43a3650e3327f586a27c9fde724736"
+        },
+        "move_bp": {
+          "origin": "Cálculo",
+          "value": 96.10000000000002
+        },
+        "start": {
+          "origin": "Julgamento",
+          "value": [
+            0.49258018190521785,
+            0.325058697485696,
+            0.18236112060908613
+          ]
+        },
+        "now": {
+          "origin": "Cálculo",
+          "value": [
+            0.5355790872882442,
+            0.42983314051900784,
+            0.03458777219274794
           ]
         },
         "changes": [],
